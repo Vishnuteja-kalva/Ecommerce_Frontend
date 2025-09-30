@@ -70,7 +70,7 @@ export function ProductList(props) {
     useEffect(() => {
         const fetchDisplay = async () => {
             try {
-                const res = await axios.get('http://127.0.0.1:8000/books/');
+                const res = await axios.get('https://ecommerce-kvt.onrender.com/books/');
                 props.setProducts(res.data);
             } catch (err) {
                 console.error(err);
@@ -117,7 +117,7 @@ export function ProductList(props) {
                                 };
                                 console.log("Sending cart item:", cartItem);
                                 try {
-                                    const response = await axios.post('http://127.0.0.1:8000/cart/', cartItem);
+                                    const response = await axios.post('https://ecommerce-kvt.onrender.com/cart/', cartItem);
                                     
                                 } catch (err) {
                                     console.error(err);
